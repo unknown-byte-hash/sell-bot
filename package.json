@@ -1,0 +1,19 @@
+{
+  "name": "Crownstore-autobuy-bot",
+  "version": "1.0.0",
+  "description": "CrownStore Discord AutoBuy Bot with LTC payment detection",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.7",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
